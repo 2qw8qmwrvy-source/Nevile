@@ -16,9 +16,9 @@
     "@nevile/db": "workspace:*",
     "@nevile/payments": "workspace:*",
     "@nevile/storage": "workspace:*",
-    "@trpc/server": "11.19.0",
+    "@trpc/server": "11.29.7",
     "pdf-lib": "1.17.1",
-    "superjson": "2.2.6",
+    "superjson": "2.2.7",
     "zod": "4.6.7"
   },
   "devDependencies": {
